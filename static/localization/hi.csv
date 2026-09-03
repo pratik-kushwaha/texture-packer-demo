@@ -1,0 +1,145 @@
+OK;ठीक है
+YES;हाँ
+NO;नहीं
+CANCEL;रद्द करें
+SAVE;सहेजें
+IMAGES;चित्र
+LANGUAGE;भाषा:
+ADD_IMAGES;चित्र जोड़ें
+ADD_IMAGES_TITLE;चित्र जोड़ें
+ADD_FOLDER;फ़ोल्डर जोड़ें
+ADD_FOLDER_TITLE;फ़ोल्डर जोड़ें
+ADD_ZIP;ZIP जोड़ें
+ADD_ZIP_TITLE;ज़िप किए गए चित्र जोड़ें
+IMAGE_DROP_HELP;या चित्रों को यहाँ खींचकर छोड़ें
+CLEAR;साफ़ करें
+CLEAR_TITLE;सभी चित्र साफ़ करें
+DELETE;हटाएँ
+DELETE_TITLE;चुने हुए चित्र हटाएँ
+REPLACE_FILES_PROMPT;मौजूदा फ़ाइलें बदलें?
+DISPLAY_OUTLINES;आउटलाइन:
+SCALE;स्केल:
+SHOW_SPRITES;एनिमेशन
+SPRITE_NAME;स्प्राइट नाम:
+ANIMATION_SPEED;एनिमेशन गति:
+TEXTURE_NAME;टेक्सचर नाम:
+TEXTURE_NAME_TITLE;निर्यात के लिए टेक्सचर नाम
+TEXTURE_FORMAT;टेक्सचर फ़ॉर्मैट:
+TEXTURE_FORMAT_TITLE;निर्यात के लिए टेक्सचर फ़ॉर्मैट
+EXPORT_QUALITY;गुणवत्ता:
+EXPORT_QUALITY_TITLE;JPG/WebP निर्यात गुणवत्ता
+EXPORT_QUALITY_PNG_NOTE;PNG लॉसलेस है; गुणवत्ता लागू नहीं होती।
+JPG_TRANSPARENCY_WARNING;JPG पारदर्शिता हटा देता है।
+REMOVE_FILE_EXT;फ़ाइल एक्सटेंशन हटाएँ:
+REMOVE_FILE_EXT_TITLE;स्प्राइट नाम से फ़ाइल एक्सटेंशन हटाएँ
+PREPEND_FOLDER;फ़ोल्डर नाम पहले जोड़ें:
+PREPEND_FOLDER_TITLE;फ़ाइल नाम से पहले फ़ोल्डर नाम जोड़ें
+BASE64_EXPORT_TITLE;base64 फ़ॉर्मैट में निर्यात करें (यदि संभव हो)
+BASE64_EXPORT;base64 में निर्यात करें
+TINIFY_TITLE;https://tinypng.com का उपयोग करके Tinify
+TINIFY;Tinify
+TINIFY_KEY_TITLE;TinyPNG कुंजी https://tinypng.com/developers
+TINIFY_KEY;TinyPNG कुंजी
+DISABLE_SMOOTHING;स्मूदिंग बंद करें
+DISABLE_SMOOTHING_TITLE;चित्र स्मूदिंग बंद करें
+SCALE;स्केल:
+SCALE_TITLE;बेस टेक्सचर स्केल
+FILTER;फ़िल्टर:
+FILTER_TITLE;परिणाम टेक्सचर के लिए फ़िल्टर
+FORMAT;फ़ॉर्मैट:
+FORMAT_TITLE;निर्यात फ़ॉर्मैट
+FILE_NAME;फ़ाइल नाम:
+FILE_NAME_TITLE;परिणाम फ़ाइल नाम
+SAVE_PATH;सहेजने का पथ
+SAVE_PATH_TITLE;पैक परिणामों को सहेजने का पथ
+WIDTH;चौड़ाई:
+WIDTH_TITLE;अधिकतम टेक्सचर चौड़ाई
+HEIGHT;ऊँचाई:
+HEIGHT_TITLE;अधिकतम टेक्सचर ऊँचाई
+FIXED_SIZE;निश्चित आकार:
+POWER_OF_TWO;दो की घात:
+POWER_OF_TWO_TITLE;दो की घात वाला टेक्सचर आकार
+FIXED_SIZE_TITLE;निश्चित टेक्सचर आकार
+PADDING;पैडिंग:
+PADDING_TITLE;स्प्राइट पैडिंग
+EXTRUDE;एक्सट्रूड:
+EXTRUDE_TITLE;स्प्राइट बॉर्डर पिक्सेल एक्सट्रूड आकार
+ALLOW_ROTATION;रोटेशन की अनुमति:
+ALLOW_ROTATION_TITLE;स्प्राइट रोटेशन की अनुमति दें
+ALLOW_TRIM;ट्रिम की अनुमति:
+ALLOW_TRIM_TITLE;स्प्राइट ट्रिम की अनुमति दें
+ALPHA_THRESHOLD;अल्फ़ा सीमा:
+ALPHA_THRESHOLD_TITLE;अल्फ़ा सीमा मान
+TRIM_MODE;ट्रिम मोड:
+TRIM_MODE_TITLE;ट्रिम मोड विकल्प
+DETECT_IDENTICAL;समान पहचानें:
+DETECT_IDENTICAL_TITLE;समान स्प्राइट पहचानें
+PACKER;पैकर:
+PACKER_TITLE;पैकर
+PACKER_METHOD;विधि:
+PACKER_METHOD_TITLE;पैकर विधि
+EXPORT;निर्यात करें
+PLEASE_WAIT;कृपया प्रतीक्षा करें...
+INVALID_SIZE_ERROR;अमान्य आकार। न्यूनतम: %sx%s
+NO_IMAGES_ERROR;कृपया पहले चित्र जोड़ें
+CLEAR_WARNING;सच में सभी चित्र साफ़ करें?
+INVALID_ZIP_ERROR;अमान्य zip फ़ाइल
+NO_TINIFY_KEY_ERROR;कृपया अपनी TinyPNG कुंजी सेट करें https://tinypng.com/developers
+TINIFY_ERROR;Tinify त्रुटि: %s
+TINIFY_ERROR_COMMON;Tinify त्रुटि...
+OLD_BROWSER_MESSAGE1;क्षमा करें, आपका ब्राउज़र इस एप्लिकेशन के लिए बहुत पुराना है...
+OLD_BROWSER_MESSAGE2;कृपया आधुनिक ब्राउज़र में से एक का उपयोग करें:
+ABOUT_HOMEPAGE;होम पेज:
+ABOUT_SOURCES;स्रोत:
+ABOUT_BUGS;बग ट्रैकर:
+ABOUT_APPS;ऐप डाउनलोड करें:
+ABOUT_WEB;वेब संस्करण:
+ABOUT_LIBS;उपयोग की गई लाइब्रेरी:
+ABOUT_GULP_VERSION;Gulp मॉड्यूल:
+ABOUT_WEBPACK_VERSION;Webpack प्लगइन:
+ABOUT_CONTRIBUTORS;योगदानकर्ता:
+EXPORTER_ERROR;निर्यात त्रुटि: %s
+CUSTOM_EXPORTER_ERROR;टेम्पलेट त्रुटि: %s
+FILE_EXT;फ़ाइल एक्सटेंशन:
+DOCUMENTATION;दस्तावेज़
+SAVE_CHANGES_CONFIRM;प्रोजेक्ट परिवर्तन सहेजें?
+MENU_FILE;फ़ाइल
+MENU_FILE_PROJECT_NEW;नया प्रोजेक्ट
+MENU_FILE_PROJECT_LOAD;प्रोजेक्ट खोलें
+MENU_FILE_PROJECT_LOAD_RECENT;हाल का खोलें
+MENU_FILE_PROJECT_SAVE;प्रोजेक्ट सहेजें
+MENU_FILE_PROJECT_SAVE_AS;प्रोजेक्ट ऐसे सहेजें...
+MENU_FILE_PREFERENCES_SAVE;प्राथमिकताएँ सहेजें
+MENU_FILE_INSTALL_CLI;CLI इंस्टॉल करें
+MENU_FILE_EXIT;बाहर निकलें
+MENU_ACTIONS;क्रियाएँ
+MENU_ACTIONS_ADD_IMAGES;चित्र जोड़ें
+MENU_ACTIONS_ADD_FOLDER;फ़ोल्डर जोड़ें
+MENU_ACTIONS_SELECT_ALL;सभी चुनें
+MENU_ACTIONS_DELETE;हटाएँ
+MENU_ACTIONS_CLEAR;साफ़ करें
+MENU_ACTIONS_EXPORT;निर्यात करें
+MENU_TOOLS;टूल
+MENU_TOOLS_SPLITTER;शीट विभाजित करें
+MENU_LANGUAGE;भाषा
+MENU_HELP;मदद
+MENU_HELP_ABOUT;बारे में
+UPDATER_TITLE;नया संस्करण उपलब्ध है: %s
+CLOSE;बंद करें
+INSTALL;इंस्टॉल करें
+SKIP_VERSION;छोड़ें
+SKIP_VERSION_CONFIRM;क्या सच में इस संस्करण को छोड़ना है और फिर याद नहीं दिलाना है?
+CONTEXT_MENU_UNDO;पूर्ववत करें
+CONTEXT_MENU_REDO;फिर करें
+CONTEXT_MENU_CUT;काटें
+CONTEXT_MENU_COPY;कॉपी करें
+CONTEXT_MENU_PASTE;पेस्ट करें
+CONTEXT_MENU_DELETE;हटाएँ
+CONTEXT_MENU_SELECT_ALL;सभी चुनें
+ADD_SPLIT_IMAGES;Add to packer
+SPLIT;विभाजित करें
+SELECT_TEXTURE;टेक्सचर
+SELECT_DATA_FILE;डेटा फ़ाइल
+SPLITTER;शीट विभाजित करें
+SPLITTER_ERROR_NO_FRAMES;स्प्राइट नहीं मिले। संभवतः atlas फ़ॉर्मैट गलत है।
+HOLD_TRIM;ट्रिम बनाए रखें:

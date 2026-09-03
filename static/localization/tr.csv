@@ -1,0 +1,145 @@
+OK;Tamam
+YES;Evet
+NO;Hayır
+CANCEL;İptal
+SAVE;Kaydet
+IMAGES;Görseller
+LANGUAGE;dil:
+ADD_IMAGES;Görsel ekle
+ADD_IMAGES_TITLE;Görsel ekle
+ADD_FOLDER;Klasör ekle
+ADD_FOLDER_TITLE;Klasör ekle
+ADD_ZIP;ZIP ekle
+ADD_ZIP_TITLE;Sıkıştırılmış görseller ekle
+IMAGE_DROP_HELP;veya görselleri buraya sürükleyip bırakın
+CLEAR;Temizle
+CLEAR_TITLE;Tüm görselleri temizle
+DELETE;Sil
+DELETE_TITLE;Seçili görselleri sil
+REPLACE_FILES_PROMPT;Var olan dosyalar değiştirilsin mi?
+DISPLAY_OUTLINES;Çerçeveler:
+SCALE;Ölçek:
+SHOW_SPRITES;Animasyonlar
+SPRITE_NAME;Sprite adı:
+ANIMATION_SPEED;Animasyon hızı:
+TEXTURE_NAME;Doku adı:
+TEXTURE_NAME_TITLE;Dışa aktarılacak doku adı
+TEXTURE_FORMAT;Doku biçimi:
+TEXTURE_FORMAT_TITLE;Dışa aktarılacak doku biçimi
+EXPORT_QUALITY;Kalite:
+EXPORT_QUALITY_TITLE;JPG/WebP dışa aktarma kalitesi
+EXPORT_QUALITY_PNG_NOTE;PNG kayıpsızdır; kalite uygulanmaz.
+JPG_TRANSPARENCY_WARNING;JPG saydamlığı kaldırır.
+REMOVE_FILE_EXT;Dosya uzantısını kaldır:
+REMOVE_FILE_EXT_TITLE;Sprite adından dosya uzantısını kaldır
+PREPEND_FOLDER;Klasör adını başa ekle:
+PREPEND_FOLDER_TITLE;Dosya adına klasör adını başa ekle
+BASE64_EXPORT_TITLE;Base64 biçiminde dışa aktar (mümkünse)
+BASE64_EXPORT;Base64 olarak dışa aktar
+TINIFY_TITLE;https://tinypng.com kullanarak Tinify
+TINIFY;Tinify
+TINIFY_KEY_TITLE;TinyPNG anahtarı https://tinypng.com/developers
+TINIFY_KEY;TinyPNG anahtarı
+DISABLE_SMOOTHING;Yumuşatmayı kapat
+DISABLE_SMOOTHING_TITLE;Görsel yumuşatmayı kapat
+SCALE;Ölçek:
+SCALE_TITLE;Temel doku ölçeği
+FILTER;Filtre:
+FILTER_TITLE;Sonuç dokusu için filtre
+FORMAT;Biçim:
+FORMAT_TITLE;Dışa aktarma biçimi
+FILE_NAME;Dosya adı:
+FILE_NAME_TITLE;Sonuç dosyası adı
+SAVE_PATH;Kayıt yolu
+SAVE_PATH_TITLE;Paket sonuçlarını kaydetme yolu
+WIDTH;Genişlik:
+WIDTH_TITLE;En büyük doku genişliği
+HEIGHT;Yükseklik:
+HEIGHT_TITLE;En büyük doku yüksekliği
+FIXED_SIZE;Sabit boyut:
+POWER_OF_TWO;İkinin kuvveti:
+POWER_OF_TWO_TITLE;İkinin kuvveti doku boyutu
+FIXED_SIZE_TITLE;Sabit doku boyutu
+PADDING;Boşluk:
+PADDING_TITLE;Sprite boşluğu
+EXTRUDE;Taşır:
+EXTRUDE_TITLE;Sprite kenar piksellerini taşırma boyutu
+ALLOW_ROTATION;Döndürmeye izin ver:
+ALLOW_ROTATION_TITLE;Sprite döndürmeye izin ver
+ALLOW_TRIM;Kırpmaya izin ver:
+ALLOW_TRIM_TITLE;Sprite kırpmaya izin ver
+ALPHA_THRESHOLD;Alfa eşiği:
+ALPHA_THRESHOLD_TITLE;Alfa eşiği değeri
+TRIM_MODE;Kırpma modu:
+TRIM_MODE_TITLE;Kırpma modu seçenekleri
+DETECT_IDENTICAL;Aynı olanları algıla:
+DETECT_IDENTICAL_TITLE;Aynı sprite'ları algıla
+PACKER;Paketleyici:
+PACKER_TITLE;Paketleyici
+PACKER_METHOD;Yöntem:
+PACKER_METHOD_TITLE;Paketleyici yöntemi
+EXPORT;Dışa aktar
+PLEASE_WAIT;Lütfen bekleyin...
+INVALID_SIZE_ERROR;Geçersiz boyut. En az: %sx%s
+NO_IMAGES_ERROR;Lütfen önce görsel ekleyin
+CLEAR_WARNING;Tüm görseller gerçekten temizlensin mi?
+INVALID_ZIP_ERROR;Geçersiz zip dosyası
+NO_TINIFY_KEY_ERROR;Lütfen TinyPNG anahtarınızı ayarlayın https://tinypng.com/developers
+TINIFY_ERROR;Tinify hatası: %s
+TINIFY_ERROR_COMMON;Tinify hatası...
+OLD_BROWSER_MESSAGE1;Üzgünüz, tarayıcınız bu uygulama için çok eski...
+OLD_BROWSER_MESSAGE2;Lütfen modern tarayıcılardan birini kullanın:
+ABOUT_HOMEPAGE;Ana sayfa:
+ABOUT_SOURCES;Kaynaklar:
+ABOUT_BUGS;Hata izleyici:
+ABOUT_APPS;Uygulamayı indir:
+ABOUT_WEB;Web sürümü:
+ABOUT_LIBS;Kullanılan kütüphaneler:
+ABOUT_GULP_VERSION;Gulp modülü:
+ABOUT_WEBPACK_VERSION;Webpack eklentisi:
+ABOUT_CONTRIBUTORS;Katkıda bulunanlar:
+EXPORTER_ERROR;Dışa aktarma hatası: %s
+CUSTOM_EXPORTER_ERROR;Şablon hatası: %s
+FILE_EXT;Dosya uzantısı:
+DOCUMENTATION;dokümantasyon
+SAVE_CHANGES_CONFIRM;Proje değişiklikleri kaydedilsin mi?
+MENU_FILE;Dosya
+MENU_FILE_PROJECT_NEW;Yeni proje
+MENU_FILE_PROJECT_LOAD;Proje aç
+MENU_FILE_PROJECT_LOAD_RECENT;Son kullanılanı aç
+MENU_FILE_PROJECT_SAVE;Projeyi kaydet
+MENU_FILE_PROJECT_SAVE_AS;Projeyi farklı kaydet...
+MENU_FILE_PREFERENCES_SAVE;Tercihleri kaydet
+MENU_FILE_INSTALL_CLI;CLI yükle
+MENU_FILE_EXIT;Çıkış
+MENU_ACTIONS;Eylemler
+MENU_ACTIONS_ADD_IMAGES;Görsel ekle
+MENU_ACTIONS_ADD_FOLDER;Klasör ekle
+MENU_ACTIONS_SELECT_ALL;Tümünü seç
+MENU_ACTIONS_DELETE;Sil
+MENU_ACTIONS_CLEAR;Temizle
+MENU_ACTIONS_EXPORT;Dışa aktar
+MENU_TOOLS;Araçlar
+MENU_TOOLS_SPLITTER;Sayfayı böl
+MENU_LANGUAGE;Dil
+MENU_HELP;Yardım
+MENU_HELP_ABOUT;Hakkında
+UPDATER_TITLE;Yeni sürüm mevcut: %s
+CLOSE;Kapat
+INSTALL;Yükle
+SKIP_VERSION;Atla
+SKIP_VERSION_CONFIRM;Bu sürüm gerçekten atlansın ve tekrar hatırlatılmasın mı?
+CONTEXT_MENU_UNDO;Geri al
+CONTEXT_MENU_REDO;Yinele
+CONTEXT_MENU_CUT;Kes
+CONTEXT_MENU_COPY;Kopyala
+CONTEXT_MENU_PASTE;Yapıştır
+CONTEXT_MENU_DELETE;Sil
+CONTEXT_MENU_SELECT_ALL;Tümünü seç
+ADD_SPLIT_IMAGES;Add to packer
+SPLIT;Böl
+SELECT_TEXTURE;Doku
+SELECT_DATA_FILE;Veri dosyası
+SPLITTER;Sayfayı böl
+SPLITTER_ERROR_NO_FRAMES;Sprite bulunamadı. Muhtemelen atlas biçimi hatalı.
+HOLD_TRIM;Kırpmayı koru:
